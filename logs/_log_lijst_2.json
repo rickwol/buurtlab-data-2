@@ -1,0 +1,7 @@
+{
+ "ok": [],
+ "leeg": [],
+ "fout": {
+  "BU01840002": "Page.evaluate: Error: geen gebouwen gevonden in deze buurt.\n    at buildFromBag (http://127.0.0.1:8790/app.js:879:26)\n    at importBuurt (http://127.0.0.1:8790/app.js:771:10)\n    at async eval (eval at evaluate (:377:30), <anonymous>:3:10)\n    at async <anonymous>:388:23"
+ }
+}
