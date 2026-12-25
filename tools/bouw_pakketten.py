@@ -65,7 +65,7 @@ async def main():
             t1=time.time()
             try:
                 await pg.goto(f'http://127.0.0.1:{a.poort}/index.html');await pg.wait_for_function("!document.getElementById('loading')",timeout=120000)
-                txt=await asyncio.wait_for(pg.evaluate(RUN,code),timeout=900)
+                txt=await asyncio.wait_for(pg.evaluate(RUN,code),timeout=3600)
                 d=json.loads(txt)
                 if d.get('leeg'): log['leeg'].append(code);print(f'{code} {naam}: geen gebouwen',flush=True)
                 else:
